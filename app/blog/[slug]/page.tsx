@@ -113,7 +113,7 @@ const posts = {
     category: "Leadership",
     author: "Office of the Senate President",
     readTime: "3 min read",
-    image: "/bio-hero.jpg", 
+    image: "/biography-hero.jpg", 
     content: `
       <p class="mb-6 text-xl leading-relaxed text-slate-300 first-letter:text-5xl first-letter:font-bold first-letter:text-blue-500 first-letter:mr-3 first-letter:float-left">
         The reappointment of Prof. Abubakar O. Sulaiman is a vote of confidence in his transformative leadership. 
