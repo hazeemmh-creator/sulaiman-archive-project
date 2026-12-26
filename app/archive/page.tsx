@@ -10,6 +10,8 @@ import {
   FaLayerGroup,
   FaMicrophone,
 } from "react-icons/fa"
+import ArchiveSearch from "@/app/components/ArchiveSearch"
+import { ARCHIVE_RECORDS } from "@/lib/archive-records"
 
 export const metadata: Metadata = {
   title: "Archival Gateway",
@@ -171,6 +173,11 @@ export default function ArchiveLandingPage() {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* Searchable Archive Index */}
+      <section className="max-w-7xl mx-auto px-6 py-12 sm:py-16">
+        <ArchiveSearch records={ARCHIVE_RECORDS} />
       </section>
 
       {/* Featured Collections */}
