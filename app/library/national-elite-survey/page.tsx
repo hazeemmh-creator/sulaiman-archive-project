@@ -143,16 +143,16 @@ export default function NationalEliteSurvey() {
         <FaLightbulb className="text-5xl text-amber-500 mx-auto mb-6" />
         <h2 className="text-3xl font-bold text-white mb-6">What Comes Next?</h2>
         <p className="text-slate-400 text-lg mb-10 leading-relaxed">
-          The 2025 findings serve as the foundation for the <span className="text-white font-bold underline decoration-blue-500 underline-offset-4">National Summit on Elite Consensus (Q1 2026)</span>. 
+          The 2025 findings are the basis for the National Survey Presentation held on 18 December 2025. They are also the basis for the <span className="text-white font-bold underline decoration-blue-500 underline-offset-4">National Summit on Elite Consensus, scheduled for Q1 2026</span>.
           The goal is to translate this data into concrete constitutional and legal reforms.
         </p>
 
         <div className="bg-slate-900 border border-slate-800 p-8 rounded-3xl group hover:border-blue-500 transition-colors">
           <h4 className="text-white font-bold mb-2">Watch the NILDS Media Feature</h4>
           <p className="text-slate-500 text-sm mb-4 italic">NILDS Unveils Survey Findings To Drive Elite Consensus Development</p>
-          <button className="text-blue-400 font-black text-xs uppercase tracking-[0.2em] group-hover:text-white transition-colors">
-            View on YouTube →
-          </button>
+          <span className="text-slate-500 font-black text-xs uppercase tracking-[0.2em]">
+            Media link unavailable
+          </span>
         </div>
 
         <div className="mt-20">

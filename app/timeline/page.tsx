@@ -62,7 +62,7 @@ const phases = [
       { year: "2023", text: "Commissioning of NILDS Permanent Site" },
       { year: "2024", text: "National Legislative Conference on Power Sector Reforms" },
       { year: "2025", text: "Digital transformation training for 700+ NASS staff" },
-      { year: "2026", text: "Upcoming: National Summit on Elite Consensus" },
+      { year: "2026", text: "Elite Consensus Presentation (18 Dec 2025) completed; National Summit on Elite Consensus scheduled for Q1 2026" },
     ]
   },
   {

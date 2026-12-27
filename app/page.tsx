@@ -27,7 +27,7 @@ const achievements = [
   {
     value: "700+",
     label: "NASS staff trained",
-    detail: "Digital transformation and paperless parliamentary capacity.",
+    detail: "Digital transformation and paperless parliamentary capacity. (Figure pending verification.)",
     href: "/impact",
     icon: <FaChartLine aria-hidden="true" />,
   },

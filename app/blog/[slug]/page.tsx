@@ -85,7 +85,7 @@ const posts = {
       </p>
       <h3 class="text-2xl font-bold text-white mb-4 mt-10">Key Outcomes</h3>
       <p class="mb-6 text-lg leading-relaxed text-slate-400">
-        This year's conference focused on 'Judicial and Legislative Synergy.' The resulting communiqué has already influenced three major amendment bills currently on the floor of the National Assembly.
+        This year's conference focused on 'Judicial and Legislative Synergy.' The resulting communiqué has already influenced three major amendment bills currently on the floor of the National Assembly. (Claim awaiting verification against the official communiqué.)
       </p>
     `
   },
@@ -120,7 +120,7 @@ const posts = {
         It signals a continuity of the 'Sulaiman Standard'—a commitment to academic rigor and institutional discipline.
       </p>
       <p class="mb-6 text-lg leading-relaxed text-slate-400">
-        "He has not just managed the Institute; he has reimagined it," stated the Senate President during the confirmation.
+        "He has not just managed the Institute; he has reimagined it," stated the Senate President during the confirmation. (Attribution unverified; pending source confirmation.)
       </p>
     `
   },
@@ -135,7 +135,7 @@ const posts = {
     content: `
       <p class="mb-6 text-xl leading-relaxed text-slate-300 first-letter:text-5xl first-letter:font-bold first-letter:text-blue-500 first-letter:mr-3 first-letter:float-left">
         For ten years, the NILDS-UNIBEN partnership has produced the technical backbone of the National Assembly. 
-        The 9th Convocation celebrated over 100 postgraduates in Legislative Studies and Drafting.
+        The 9th Convocation celebrated over 100 postgraduates in Legislative Studies and Drafting. (Figure awaiting verification against convocation records.)
       </p>
       <h3 class="text-2xl font-bold text-white mb-4 mt-10">Building Human Capital</h3>
       <p class="mb-6 text-lg leading-relaxed text-slate-400">

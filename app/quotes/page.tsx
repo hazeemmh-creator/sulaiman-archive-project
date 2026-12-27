@@ -48,7 +48,7 @@ export default function QuotesPage() {
       <p className="text-gray-300 text-lg text-center max-w-3xl mx-auto mb-12">
         A curated collection of the guiding thoughts, principles, and philosophical anchors 
         that define <span className="text-blue-300 font-semibold">The Sulaiman Standard</span>.  
-        These quotations reflect a lifetime of scholarship, public service, and institutional stewardship.
+        These quotations are presented without individual speaker, date, or venue attribution. Attribution is pending verification; they should not be read as independently verified historical statements.
       </p>
 
       {/* QUOTES GRID */}
