@@ -15,8 +15,10 @@ import {
   FaGraduationCap,
   FaHandshake,
   FaLandmark,
+  FaBuilding,
   FaMicrophone,
   FaNewspaper,
+  FaSearch,
   FaShieldAlt,
   FaUsers,
 } from "react-icons/fa"
@@ -259,6 +261,9 @@ export default function HomePage() {
                   <p className="font-sans text-[11px] font-semibold uppercase tracking-[0.28em] text-heritage-gold">
                     Digital Legacy Archive
                   </p>
+                  <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-heritage-gold border border-heritage-gold/30 px-3 py-1 rounded-full">
+                    2027 Heritage Edition
+                  </span>
                 </div>
 
                 <h1 className="font-serif font-semibold text-4xl sm:text-5xl md:text-6xl xl:text-[4.25rem] tracking-[-0.02em] leading-[1.06] text-heritage-ivory">
@@ -339,6 +344,106 @@ export default function HomePage() {
                 </figure>
               </motion.div>
             </div>
+          </div>
+        </section>
+
+        {/* RESEARCH DISCOVERY PANEL */}
+        <section className="px-6 pt-16 pb-12 max-w-7xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-heritage-ivory tracking-tight leading-tight mb-4">
+              Research Discovery
+            </h2>
+            <p className="text-sm sm:text-base text-heritage-ivory-muted max-w-2xl mx-auto leading-relaxed">
+              Explore the documented academic, institutional, legislative, humanitarian and public-service legacy
+              through curated entry points to the archive.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6 mb-12">
+            <Link
+              href="/library"
+              className="heritage-card group flex flex-col justify-between p-6 sm:p-8 h-full"
+            >
+              <div className="w-10 h-10 bg-heritage-gold/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-heritage-gold/20 transition-colors">
+                <FaBookOpen className="w-5 h-5 text-heritage-gold" aria-hidden="true" />
+              </div>
+              <h3 className="font-serif text-lg sm:text-xl font-semibold text-heritage-ivory leading-tight group-hover:text-heritage-gold transition-colors">
+                Research & Publications
+              </h3>
+              <p className="text-sm sm:text-base text-heritage-ivory-muted mt-3 leading-relaxed">
+                Peer-reviewed research, landmark publications and legislative briefs shaping reform dialogue.
+              </p>
+            </Link>
+
+            <Link
+              href="/news/7-years-milestone"
+              className="heritage-card group flex flex-col justify-between p-6 sm:p-8 h-full"
+            >
+              <div className="w-10 h-10 bg-heritage-gold/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-heritage-gold/20 transition-colors">
+                <FaBuilding className="w-5 h-5 text-heritage-gold" aria-hidden="true" />
+              </div>
+              <h3 className="font-serif text-lg sm:text-xl font-semibold text-heritage-ivory leading-tight group-hover:text-heritage-gold transition-colors">
+                Institutional Impact
+              </h3>
+              <p className="text-sm sm:text-base text-heritage-ivory-muted mt-3 leading-relaxed">
+                Seven years of transformative leadership, institutional records and development milestones.
+              </p>
+            </Link>
+
+            <Link
+              href="/speeches"
+              className="heritage-card group flex flex-col justify-between p-6 sm:p-8 h-full"
+            >
+              <div className="w-10 h-10 bg-heritage-gold/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-heritage-gold/20 transition-colors">
+                <FaMicrophone className="w-5 h-5 text-heritage-gold" aria-hidden="true" />
+              </div>
+              <h3 className="font-serif text-lg sm:text-xl font-semibold text-heritage-ivory leading-tight group-hover:text-heritage-gold transition-colors">
+                Speeches & Lectures
+              </h3>
+              <p className="text-sm sm:text-base text-heritage-ivory-muted mt-3 leading-relaxed">
+                Conference addresses, public lectures and keynote remarks across governance and policy.
+              </p>
+            </Link>
+
+            <Link
+              href="/timeline"
+              className="heritage-card group flex flex-col justify-between p-6 sm:p-8 h-full"
+            >
+              <div className="w-10 h-10 bg-heritage-gold/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-heritage-gold/20 transition-colors">
+                <FaChartLine className="w-5 h-5 text-heritage-gold" aria-hidden="true" />
+              </div>
+              <h3 className="font-serif text-lg sm:text-xl font-semibold text-heritage-ivory leading-tight group-hover:text-heritage-gold transition-colors">
+                Living Timeline
+              </h3>
+              <p className="text-sm sm:text-base text-heritage-ivory-muted mt-3 leading-relaxed">
+                A chronological journey from academic foundation to institutional transformation.
+              </p>
+            </Link>
+
+            <Link
+              href="/library"
+              className="heritage-card group flex flex-col justify-between p-6 sm:p-8 h-full"
+            >
+              <div className="w-10 h-10 bg-heritage-gold/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-heritage-gold/20 transition-colors">
+                <FaShieldAlt className="w-5 h-5 text-heritage-gold" aria-hidden="true" />
+              </div>
+              <h3 className="font-serif text-lg sm:text-xl font-semibold text-heritage-ivory leading-tight group-hover:text-heritage-gold transition-colors">
+                Knowledge Vault
+              </h3>
+              <p className="text-sm sm:text-base text-heritage-ivory-muted mt-3 leading-relaxed">
+                Curated collections, theses, broadcasts and archival materials for researchers.
+              </p>
+            </Link>
+          </div>
+
+          <div className="flex flex-col sm:flex-row justify-center gap-4">
+            <Link
+              href="/archive"
+              className="flex items-center justify-center gap-2 border border-heritage-gold hover:bg-heritage-gold hover:text-heritage-navy transition-colors duration-300 rounded-lg px-8 sm:px-10 py-4 sm:py-5 font-serif text-lg sm:text-xl font-semibold tracking-tight"
+            >
+              <FaSearch className="w-5 h-5" aria-hidden="true" />
+              Search the Archive
+            </Link>
           </div>
         </section>
 
