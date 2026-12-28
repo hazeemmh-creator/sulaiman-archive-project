@@ -4,15 +4,15 @@ import { useEffect, useRef } from "react"
 import Link from "next/link"
 import { motion, useInView, useMotionValue, useSpring } from "framer-motion"
 import {
-  FaBook,
   FaBroadcastTower,
   FaUniversity,
   FaGlobeAfrica,
   FaHandshake,
   FaArrowRight,
   FaLandmark,
-  FaAward,
-  FaGraduationCap
+  FaGraduationCap,
+  FaUsers,
+  FaChalkboardTeacher
 } from "react-icons/fa"
 
 // --- UTILITY: ANIMATED COUNTER ---
@@ -43,41 +43,49 @@ function Counter({ value, suffix = "" }: { value: number; suffix?: string }) {
 const metrics = [
   {
     id: 1,
-    value: 131,
-    suffix: "",
-    label: "FULOKOJA–NILDS PhD Matriculants",
-    sub: "Verified (26 Aug 2026)",
-    icon: <FaGraduationCap />,
+    value: 4167,
+    suffix: "+",
+    label: "Legislators Reached Through Training",
+    sub: "2019–2022 · NILDS Training Dept.",
+    sourceUrl: "https://nilds.gov.ng/departments/training",
+    sourceLabel: "NILDS Training & International Cooperation Department",
+    icon: <FaChalkboardTeacher />,
     color: "text-blue-400",
     glow: "shadow-blue-500/20"
   },
   {
     id: 2,
-    value: 71,
-    suffix: "",
-    label: "Yobe Assembly Staff Trained",
-    sub: "Verified (Dec 2026)",
-    icon: <FaGlobeAfrica />,
+    value: 3000,
+    suffix: "+",
+    label: "Legislative Aides Trained",
+    sub: "2019–2022 · NILDS Training Dept.",
+    sourceUrl: "https://nilds.gov.ng/departments/training",
+    sourceLabel: "NILDS Training & International Cooperation Department",
+    icon: <FaUsers />,
     color: "text-emerald-400",
     glow: "shadow-emerald-500/20"
   },
   {
     id: 3,
-    value: 5,
-    suffix: "",
-    label: "NILDS Staff Awarded PhDs",
-    sub: "Verified (26 Aug 2026)",
-    icon: <FaBook />,
+    value: 1000,
+    suffix: "+",
+    label: "State Legislative Training Participants",
+    sub: "2019–2022 · NILDS Training Dept.",
+    sourceUrl: "https://nilds.gov.ng/departments/training",
+    sourceLabel: "NILDS Training & International Cooperation Department",
+    icon: <FaGlobeAfrica />,
     color: "text-indigo-400",
     glow: "shadow-indigo-500/20"
   },
   {
     id: 4,
-    value: 6,
+    value: 318,
     suffix: "",
-    label: "Quiz Finalist Schools (11th Ed.)",
-    sub: "Verified (9 Nov 2026)",
-    icon: <FaAward />,
+    label: "FULOKOJA–NILDS PhD Admissions",
+    sub: "Since Aug 2022 · NILDS Matriculation Report",
+    sourceUrl: "https://nilds.gov.ng/matriculation-vc-tasks-ph-d-students-on-societal-development-through-research",
+    sourceLabel: "Official NILDS Matriculation Report",
+    icon: <FaGraduationCap />,
     color: "text-purple-400",
     glow: "shadow-purple-500/20"
   },
@@ -173,6 +181,18 @@ export default function ImpactDashboard() {
                 <p className="text-slate-400 text-sm font-medium italic">
                   {metric.label}
                 </p>
+                {metric.sourceUrl && (
+                  <a
+                    href={metric.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="mt-4 inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-blue-400 underline decoration-dotted focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/60 rounded transition-colors"
+                    aria-label={`View source: ${metric.sourceLabel}`}
+                  >
+                    Source: {metric.sourceLabel}
+                  </a>
+                )}
               </div>
             </motion.div>
           ))}
