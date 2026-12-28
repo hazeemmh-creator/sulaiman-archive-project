@@ -1,20 +1,18 @@
 "use client"
 
-import { useEffect, useState, useRef } from "react"
+import { useEffect, useRef } from "react"
 import Link from "next/link"
 import { motion, useInView, useMotionValue, useSpring } from "framer-motion"
 import {
-  FaUsers,
   FaBook,
   FaBroadcastTower,
   FaUniversity,
   FaGlobeAfrica,
-  FaChartLine,
   FaHandshake,
   FaArrowRight,
   FaLandmark,
-  FaGavel,
-  FaAward
+  FaAward,
+  FaGraduationCap
 } from "react-icons/fa"
 
 // --- UTILITY: ANIMATED COUNTER ---
@@ -45,40 +43,40 @@ function Counter({ value, suffix = "" }: { value: number; suffix?: string }) {
 const metrics = [
   {
     id: 1,
-    value: 700,
-    suffix: "+",
-    label: "Legislative Staff Trained",
-    sub: "Institutional Renewal",
-    icon: <FaGavel />,
+    value: 131,
+    suffix: "",
+    label: "FULOKOJA–NILDS PhD Matriculants",
+    sub: "Verified (26 Aug 2026)",
+    icon: <FaGraduationCap />,
     color: "text-blue-400",
     glow: "shadow-blue-500/20"
   },
   {
     id: 2,
-    value: 36,
-    suffix: " States + FCT",
-    label: "National Footprint",
-    sub: "National Coverage",
+    value: 71,
+    suffix: "",
+    label: "Yobe Assembly Staff Trained",
+    sub: "Verified (Dec 2026)",
     icon: <FaGlobeAfrica />,
     color: "text-emerald-400",
     glow: "shadow-emerald-500/20"
   },
   {
     id: 3,
-    value: 800,
-    suffix: "+",
-    label: "Research Publications",
-    sub: "Intellectual Capital",
+    value: 5,
+    suffix: "",
+    label: "NILDS Staff Awarded PhDs",
+    sub: "Verified (26 Aug 2026)",
     icon: <FaBook />,
     color: "text-indigo-400",
     glow: "shadow-indigo-500/20"
   },
   {
     id: 4,
-    value: 5000,
-    suffix: "+",
-    label: "Mentees & Students",
-    sub: "Future Leaders",
+    value: 6,
+    suffix: "",
+    label: "Quiz Finalist Schools (11th Ed.)",
+    sub: "Verified (9 Nov 2026)",
     icon: <FaAward />,
     color: "text-purple-400",
     glow: "shadow-purple-500/20"
@@ -226,7 +224,7 @@ export default function ImpactDashboard() {
   )
 }
 
-function HighlightCard({ item, isLink = false }: { item: any, isLink?: boolean }) {
+function HighlightCard({ item, isLink = false }: { item: { title: string; category: string; icon: React.ReactNode; description: string; stat: string; href?: string }, isLink?: boolean }) {
   return (
     <div className={`h-full bg-slate-900/10 backdrop-blur-md p-10 rounded-[3rem] border border-slate-900 relative overflow-hidden transition-all duration-700 ${isLink ? 'hover:border-blue-500/40 hover:bg-blue-600/[0.02]' : ''}`}>
       
@@ -244,7 +242,7 @@ function HighlightCard({ item, isLink = false }: { item: any, isLink?: boolean }
       </h3>
       
       <p className="text-slate-500 leading-relaxed mb-8 text-lg font-light italic">
-        "{item.description}"
+        &ldquo;{item.description}&rdquo;
       </p>
 
       {isLink && (

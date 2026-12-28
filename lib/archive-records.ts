@@ -1,5 +1,3 @@
-import { ReactNode } from "react";
-
 export interface ArchiveRecord {
   id: string;
   title: string;
@@ -9,6 +7,7 @@ export interface ArchiveRecord {
   year?: string;
   keywords: string[];
   source?: string;
+  sourceUrl?: string;
 }
 
 export const ARCHIVE_RECORDS: ArchiveRecord[] = [
@@ -151,5 +150,71 @@ export const ARCHIVE_RECORDS: ArchiveRecord[] = [
     year: "2024",
     keywords: ["milestone", "dossier", "leadership", "development"],
     source: "Institutional Records"
+  },
+  {
+    id: "quiz-11th-2026",
+    title: "11th National Quiz Competition (2026)",
+    category: "Media",
+    description: "Grand finale held 9 Nov 2026 at NILDS Abuja. Six finalist schools from Nigeria's geopolitical zones; Model Secondary School, Akure won (75%, ₦1,000,000); runners-up Annunciation Catholic College, Irrua and Government Day Secondary School, Kuwiri, Jos. Source: nilds.gov.ng/nilds-holds-11th-national-quiz-competition-grand-finale-rewards-outstanding-secondary-schools.",
+    href: "/library/national-quiz-competition",
+    year: "2026",
+    keywords: ["quiz", "youth", "competition", "legislative", "civic education", "2026"],
+    source: "NILDS — nilds.gov.ng/nilds-holds-11th-national-quiz-competition-grand-finale-rewards-outstanding-secondary-schools",
+    sourceUrl: "https://nilds.gov.ng/nilds-holds-11th-national-quiz-competition-grand-finale-rewards-outstanding-secondary-schools"
+  },
+  {
+    id: "staff-phd-2026",
+    title: "Five NILDS Staff Awarded PhDs (2026)",
+    category: "Academic",
+    description: "Five staff (Musibau Moshood, Andrawus Musa, Adebayo Jimoh, Stacy Igwe, Patrick Udefuna) obtained PhDs while serving the Institute. Announced 26 Aug 2026. Source: nilds.gov.ng/nilds-celebrates-five-staff-as-they-bag-ph-d-degrees.",
+    href: "/library/academic-programmes",
+    year: "2026",
+    keywords: ["staff", "phd", "academic advancement", "human capital"],
+    source: "NILDS — nilds.gov.ng/nilds-celebrates-five-staff-as-they-bag-ph-d-degrees",
+    sourceUrl: "https://nilds.gov.ng/nilds-celebrates-five-staff-as-they-bag-ph-d-degrees"
+  },
+  {
+    id: "end-of-year-2026",
+    title: "NILDS End-of-Year Staff Celebration (Dec 2026)",
+    category: "Institutional",
+    description: "Staff excellence event, Dec 2026, Abuja. Awards: Best Staff Mr Aminu Dole (car), Academic Staff Mr Obot Etimbuk, Best Dressed Staff. 2027 priority: coordinated capacity-building framework. Source: nilds.gov.ng/nilds-celebrates-staff-excellence-at-end-of-year-event-awards-car-to-best-staff-of-the-year.",
+    href: "/news/7-years-milestone",
+    year: "2026",
+    keywords: ["staff recognition", "awards", "welfare", "2026"],
+    source: "NILDS — nilds.gov.ng/nilds-celebrates-staff-excellence-at-end-of-year-event-awards-car-to-best-staff-of-the-year",
+    sourceUrl: "https://nilds.gov.ng/nilds-celebrates-staff-excellence-at-end-of-year-event-awards-car-to-best-staff-of-the-year"
+  },
+  {
+    id: "yobe-assembly-training-2026",
+    title: "Yobe State House of Assembly Staff Training (Dec 2026)",
+    category: "Institutional",
+    description: "NILDS trained 71 Yobe Assembly staff to strengthen legislative effectiveness. Dec 2026. Source: nilds.gov.ng/nilds-wraps-up-2026-staff-training-with-legislative-security-program-plans-coordinated-capacity-building-for-2027.",
+    href: "/projects",
+    year: "2026",
+    keywords: ["training", "legislative capacity", "yobe", "2026"],
+    source: "NILDS — nilds.gov.ng/nilds-wraps-up-2026-staff-training-with-legislative-security-program-plans-coordinated-capacity-building-for-2027",
+    sourceUrl: "https://nilds.gov.ng/nilds-wraps-up-2026-staff-training-with-legislative-security-program-plans-coordinated-capacity-building-for-2027"
+  },
+  {
+    id: "fulokoja-matriculation-2026",
+    title: "FULOKOJA–NILDS PhD Partnership Matriculation (26 Aug 2026)",
+    category: "Academic",
+    description: "191 postgraduate matriculants (2023/2024 intake); 131 via FULOKOJA–NILDS partnership. 318 cumulative PhD admissions since Aug 2022. Matriculation, not graduation. Source: nilds.gov.ng/matriculation-vc-tasks-ph-d-students-on-societal-development-through-research.",
+    href: "/library/academic-programmes",
+    year: "2026",
+    keywords: ["phd", "matriculation", "fulokoja", "partnership", "academic"],
+    source: "NILDS — nilds.gov.ng/matriculation-vc-tasks-ph-d-students-on-societal-development-through-research",
+    sourceUrl: "https://nilds.gov.ng/matriculation-vc-tasks-ph-d-students-on-societal-development-through-research"
+  },
+  {
+    id: "nji-idea-2026",
+    title: "NILDS–NJI and NILDS–International IDEA Engagements (Dec 2026)",
+    category: "Institutional",
+    description: "Exploratory/strategic engagements: NILDS–NJI (17 Dec 2026) on judicial/legislative capacity; NILDS–International IDEA (10 Dec 2026) on civil society engagement and democratic governance. Exploratory, not formal agreements. Source: nilds.gov.ng/news.",
+    href: "/projects",
+    year: "2026",
+    keywords: ["partnership", "nji", "international idea", "civil society", "2026"],
+    source: "NILDS — nilds.gov.ng/news",
+    sourceUrl: "https://nilds.gov.ng/news"
   }
 ];

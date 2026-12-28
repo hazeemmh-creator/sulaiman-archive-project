@@ -229,9 +229,23 @@ export default function ArchiveSearch({ records, onRecordClick }: ArchiveSearchP
                 <span className="text-[11px] uppercase tracking-widest text-heritage-gold-soft font-medium truncate max-w-[200px]">
                   {record.source || "Archival Record"}
                 </span>
-                <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-heritage-ivory-subtle group-hover:text-heritage-gold transition-colors">
-                  Open Record
-                  <FaArrowRight className="h-3 w-3 group-hover:translate-x-1 transition-transform" />
+                <span className="inline-flex items-center gap-3">
+                  {record.sourceUrl && (
+                    <a
+                      href={record.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="inline-flex items-center gap-1 text-[11px] font-semibold text-heritage-gold hover:text-heritage-gold-soft underline decoration-dotted focus:outline-none focus-visible:ring-2 focus-visible:ring-heritage-gold/60 rounded"
+                      aria-label="View original source report"
+                    >
+                      View Original Source
+                    </a>
+                  )}
+                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-heritage-ivory-subtle group-hover:text-heritage-gold transition-colors">
+                    Open Record
+                    <FaArrowRight className="h-3 w-3 group-hover:translate-x-1 transition-transform" />
+                  </span>
                 </span>
               </div>
             </div>
