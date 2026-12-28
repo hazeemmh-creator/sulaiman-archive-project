@@ -1,8 +1,7 @@
 "use client"
 
-import { useEffect, useRef } from "react"
 import Link from "next/link"
-import { motion, useInView, useMotionValue, useSpring } from "framer-motion"
+import { motion } from "framer-motion"
 import {
   FaBroadcastTower,
   FaUniversity,
@@ -15,28 +14,14 @@ import {
   FaChalkboardTeacher
 } from "react-icons/fa"
 
-// --- UTILITY: ANIMATED COUNTER ---
+// --- UTILITY: STATIC COUNTER ---
 function Counter({ value, suffix = "" }: { value: number; suffix?: string }) {
-  const ref = useRef<HTMLSpanElement>(null)
-  const motionValue = useMotionValue(0)
-  const springValue = useSpring(motionValue, { damping: 40, stiffness: 80 })
-  const isInView = useInView(ref, { once: true, margin: "-100px" })
-
-  useEffect(() => {
-    if (isInView) {
-      motionValue.set(value)
-    }
-  }, [isInView, value, motionValue])
-
-  useEffect(() => {
-    springValue.on("change", (latest) => {
-      if (ref.current) {
-        ref.current.textContent = Math.floor(latest).toLocaleString() + suffix
-      }
-    })
-  }, [springValue, suffix])
-
-  return <span ref={ref} className="tabular-nums" />
+  return (
+    <span className="tabular-nums">
+      {value.toLocaleString("en-US")}
+      {suffix}
+    </span>
+  )
 }
 
 // --- DATASET: METRICS ---
