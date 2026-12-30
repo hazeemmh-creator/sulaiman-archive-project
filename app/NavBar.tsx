@@ -29,6 +29,7 @@ const menus = [
     label: "Archive",
     items: [
       { href: "/library", title: "Knowledge Vault", subtitle: "Programmes and documents" },
+      { href: "/partnerships", title: "Partnerships Observatory", subtitle: "Provenance-graded institutional dossiers" },
       { href: "/speeches", title: "Speeches", subtitle: "Public voice and civic engagement" },
       { href: "/legacy-wall", title: "Legacy Wall", subtitle: "Recognition and historic moments" },
       { href: "/testimonials", title: "Voices of Amana", subtitle: "Human impact stories" },
