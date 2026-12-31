@@ -350,7 +350,7 @@ export default function PartnershipsObservatoryPage() {
   }, [searchTerm, selectedDomain, selectedContinuity, selectedTier]);
 
   return (
-    <div className="min-h-screen bg-[#EAE6DC] text-[#10243A] selection:bg-[#C5A15A] selection:text-[#10243A]">
+    <div className="min-h-screen bg-[#DFDCD3] text-[#10243A] selection:bg-[#C5A15A] selection:text-[#10243A]">
       {/* HEADER SECTION */}
       <section className="relative bg-[#10243A] text-[#F7F5EF] pt-12 pb-16 px-4 sm:px-6 lg:px-8 border-b-4 border-[#C5A15A] overflow-hidden">
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#C5A15A_1px,transparent_1px)] [background-size:16px_16px] pointer-events-none" />
@@ -387,8 +387,8 @@ export default function PartnershipsObservatoryPage() {
               <div className="text-xs text-[#F7F5EF]/80 font-medium">Partnership Domains</div>
             </div>
             <div className="bg-[#10243A]/80 p-4 rounded-lg border border-[#C5A15A]/30">
-              <div className="text-2xl sm:text-3xl font-serif font-bold text-[#C5A15A]">Source-Linked Pilot</div>
-              <div className="text-xs text-[#F7F5EF]/80 font-medium">Six documented relationships</div>
+              <div className="text-2xl sm:text-3xl font-serif font-bold text-[#C5A15A]">6</div>
+              <div className="text-xs text-[#F7F5EF]/80 font-medium">Source-Linked Records</div>
             </div>
           </div>
         </div>
@@ -396,7 +396,7 @@ export default function PartnershipsObservatoryPage() {
 
       {/* PROVENANCE TIER TAXONOMY & EXPLANATION */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="bg-[#F7F5EF] rounded-xl p-6 shadow-sm border border-[#10243A]/10 mb-8">
+        <div className="bg-[#EEECE5] rounded-xl p-6 shadow-sm border border-[#10243A]/10 mb-8">
           <h2 className="text-lg font-serif font-bold text-[#10243A] mb-3 flex items-center gap-2">
             <Info className="w-5 h-5 text-[#C5A15A]" />
             Provenance Grading Standard & Methodology
@@ -407,7 +407,7 @@ export default function PartnershipsObservatoryPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
             <div className="p-3.5 rounded-lg bg-[#10243A]/5 border-l-4 border-[#10243A]">
               <span className="font-bold text-[#10243A] block mb-1">Tier-A: Official Institutional Evidence</span>
-              <span>Backed by signed MoUs, official gazettes, Senate resolutions, or executed grant protocols in the physical archive.</span>
+              <span>Supported by relevant official institutional announcements, reports or documented agreements. Executed copies are identified separately where available.</span>
             </div>
             <div className="p-3.5 rounded-lg bg-[#C5A15A]/10 border-l-4 border-[#C5A15A]">
               <span className="font-bold text-[#10243A] block mb-1">Tier-B: Official Secondary Source</span>
@@ -421,7 +421,7 @@ export default function PartnershipsObservatoryPage() {
         </div>
 
         {/* SEARCH AND FILTER BAR */}
-        <div className="bg-[#F7F5EF] rounded-xl p-6 shadow-sm border border-[#10243A]/10 mb-8">
+        <div className="bg-[#EEECE5] rounded-xl p-6 shadow-sm border border-[#10243A]/10 mb-8">
           <div className="flex flex-col lg:flex-row gap-4 items-stretch lg:items-center justify-between mb-4">
             <div className="relative flex-1">
               <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#10243A]/50" />
@@ -430,7 +430,7 @@ export default function PartnershipsObservatoryPage() {
                 placeholder="Search dossiers by partner, record ID, or keyword..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-[#10243A]/20 bg-[#F7F5EF]/50 text-sm focus:outline-none focus:ring-2 focus:ring-[#C5A15A] focus:border-transparent transition-all"
+                className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-[#10243A]/20 bg-[#EEECE5]/50 text-sm focus:outline-none focus:ring-2 focus:ring-[#C5A15A] focus:border-transparent transition-all"
               />
               {searchTerm && (
                 <button
@@ -449,7 +449,7 @@ export default function PartnershipsObservatoryPage() {
                 <select
                   value={selectedDomain}
                   onChange={(e) => setSelectedDomain(e.target.value)}
-                  className="px-3 py-2 rounded-lg border border-[#10243A]/20 bg-[#F7F5EF] text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#C5A15A]"
+                  className="px-3 py-2 rounded-lg border border-[#10243A]/20 bg-[#EEECE5] text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#C5A15A]"
                 >
                   <option value="ALL">All Domains</option>
                   <option value="ACA">Academic (ACA)</option>
@@ -464,7 +464,7 @@ export default function PartnershipsObservatoryPage() {
                 <select
                   value={selectedContinuity}
                   onChange={(e) => setSelectedContinuity(e.target.value)}
-                  className="px-3 py-2 rounded-lg border border-[#10243A]/20 bg-[#F7F5EF] text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#C5A15A]"
+                  className="px-3 py-2 rounded-lg border border-[#10243A]/20 bg-[#EEECE5] text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#C5A15A]"
                 >
                   <option value="ALL">All Continuity Types</option>
                   <option value="pre-2019-legacy-expanded">Pre-2019 (Expanded)</option>
@@ -480,7 +480,7 @@ export default function PartnershipsObservatoryPage() {
                 <select
                   value={selectedTier}
                   onChange={(e) => setSelectedTier(e.target.value)}
-                  className="px-3 py-2 rounded-lg border border-[#10243A]/20 bg-[#F7F5EF] text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#C5A15A]"
+                  className="px-3 py-2 rounded-lg border border-[#10243A]/20 bg-[#EEECE5] text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#C5A15A]"
                 >
                   <option value="ALL">All Tiers</option>
                   <option value="Tier-A">Tier-A (Official Evidence)</option>
@@ -513,7 +513,7 @@ export default function PartnershipsObservatoryPage() {
           {filteredDossiers.map((dossier) => (
             <div
               key={dossier.id}
-              className="bg-[#F7F5EF] rounded-xl border border-[#10243A]/15 shadow-sm hover:shadow-md transition-all flex flex-col justify-between overflow-hidden group"
+              className="bg-[#EEECE5] rounded-xl border border-[#10243A]/15 shadow-sm hover:shadow-md transition-all flex flex-col justify-between overflow-hidden group"
             >
               <div className="p-6">
                 {/* CARD TOP META */}
@@ -565,7 +565,7 @@ export default function PartnershipsObservatoryPage() {
                     {dossier.instruments.map((inst) => (
                       <span
                         key={inst}
-                        className="px-1.5 py-0.5 rounded bg-[#F7F5EF]/70 border border-[#10243A]/15 text-[10px] font-mono text-[#10243A]"
+                        className="px-1.5 py-0.5 rounded bg-[#EEECE5]/70 border border-[#10243A]/15 text-[10px] font-mono text-[#10243A]"
                       >
                         {inst}
                       </span>
@@ -575,7 +575,7 @@ export default function PartnershipsObservatoryPage() {
               </div>
 
               {/* CARD FOOTER ACTIONS */}
-              <div className="px-6 py-4 bg-[#F7F5EF]/70 border-t border-[#10243A]/15 flex items-center justify-between gap-2">
+              <div className="px-6 py-4 bg-[#EEECE5]/70 border-t border-[#10243A]/15 flex items-center justify-between gap-2">
                 <button
                   onClick={() => setActiveModalDossier(dossier)}
                   className="text-xs font-semibold text-[#10243A] hover:text-[#C5A15A] inline-flex items-center gap-1 transition-colors"
@@ -630,7 +630,7 @@ export default function PartnershipsObservatoryPage() {
               {/* MODAL BODY */}
               <div className="p-6 space-y-6 font-sans">
                 {/* STATUTORY BASIS */}
-                <div className="bg-[#F7F5EF] p-4 rounded-xl border border-[#10243A]/10">
+                <div className="bg-[#EEECE5] p-4 rounded-xl border border-[#10243A]/10">
                   <h4 className="text-xs font-mono uppercase font-bold text-[#10243A]/70 mb-1 flex items-center gap-1.5">
                     <FileCheck2 className="w-4 h-4 text-[#C5A15A]" />
                     Statutory & Authority Basis
@@ -658,7 +658,7 @@ export default function PartnershipsObservatoryPage() {
                   </h4>
                   <div className="space-y-3">
                     {activeModalDossier.milestones.map((m, idx) => (
-                      <div key={idx} className="flex gap-4 p-3.5 rounded-lg bg-[#F7F5EF]/60 border border-[#10243A]/10">
+                      <div key={idx} className="flex gap-4 p-3.5 rounded-lg bg-[#EEECE5]/60 border border-[#10243A]/10">
                         <span className="font-mono text-xs font-bold text-[#C5A15A] whitespace-nowrap pt-0.5">
                           {m.date}
                         </span>
@@ -710,7 +710,7 @@ export default function PartnershipsObservatoryPage() {
               </div>
 
               {/* MODAL FOOTER */}
-              <div className="p-4 bg-[#F7F5EF] border-t border-[#10243A]/10 flex justify-end gap-3 rounded-b-2xl">
+              <div className="p-4 bg-[#EEECE5] border-t border-[#10243A]/10 flex justify-end gap-3 rounded-b-2xl">
                 {activeModalDossier.legacyUrl && (
                   <Link
                     href={activeModalDossier.legacyUrl}
