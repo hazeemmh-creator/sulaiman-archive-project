@@ -82,8 +82,12 @@ export default function LegislativeConferencePage() {
 
         <ul className="list-disc pl-6 space-y-2">
           <li>
-            <strong>Elite Consensus Summit (Q1 2026):</strong> Based on a national survey report presented in December 2025, 
-            addressing State Police, Revenue Allocation, and Ethno-Federalism.
+            <strong>Elite Consensus Presentation (18 December 2025):</strong>
+            A national survey report was presented, addressing State Police, Revenue Allocation, and Ethno-Federalism.
+          </li>
+          <li>
+            <strong>National Summit on Elite Consensus (Q1 2026):</strong>
+            The follow-up summit to present the survey findings and advance the reform agenda. (Scheduled; not yet held.)
           </li>
           <li>
             <strong>Legislative Harmonization Workshop (March 2025):</strong> Standardizing Standing Orders across all 36 State Assemblies.
@@ -157,7 +161,7 @@ export default function LegislativeConferencePage() {
             </tr>
             <tr>
               <td className="p-3">Q1 2026</td>
-              <td className="p-3">National Summit on Elite Consensus</td>
+              <td className="p-3">National Summit on Elite Consensus (scheduled)</td>
               <td className="p-3">Reforms on State Police & Revenue Allocation</td>
             </tr>
           </tbody>

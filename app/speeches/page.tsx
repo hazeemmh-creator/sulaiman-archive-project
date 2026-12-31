@@ -2,7 +2,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { motion } from "framer-motion"
-import { FaMicrophoneAlt, FaBullhorn, FaPodcast, FaUserFriends, FaArrowLeft, FaQuoteRight } from "react-icons/fa"
+import { FaMicrophoneAlt, FaBullhorn, FaPodcast, FaUserFriends, FaArrowLeft, FaArrowRight, FaQuoteRight } from "react-icons/fa"
 
 export default function SpeechesPage() {
   return (
@@ -92,7 +92,9 @@ export default function SpeechesPage() {
                  "We are breaking down the walls of the parliament." Through <strong>Democracy Radio 104.9 FM</strong>, 
                  he translates complex legislative jargon into the language of the street, ensuring every Nigerian understands their rights.
                </p>
-               <a href="#" className="text-blue-400 text-sm font-bold uppercase tracking-widest hover:text-white transition-colors">Listen to Broadcast →</a>
+               <Link href="/library/democracy-radio-workshop" className="inline-flex items-center gap-2 text-blue-400 text-sm font-bold uppercase tracking-widest hover:text-white transition-colors">
+                 Explore the Democracy Radio Archive <FaArrowRight />
+               </Link>
             </div>
             <div>
                <div className="w-12 h-12 bg-purple-600 rounded-xl flex items-center justify-center text-white mb-6 shadow-lg shadow-purple-900/50"><FaMicrophoneAlt /></div>
