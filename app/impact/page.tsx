@@ -1,85 +1,76 @@
 "use client"
 
-import { useEffect, useState, useRef } from "react"
 import Link from "next/link"
-import { motion, useInView, useMotionValue, useSpring } from "framer-motion"
+import { motion } from "framer-motion"
 import {
-  FaUsers,
-  FaBook,
   FaBroadcastTower,
   FaUniversity,
   FaGlobeAfrica,
-  FaChartLine,
   FaHandshake,
   FaArrowRight,
   FaLandmark,
-  FaGavel,
-  FaAward
+  FaGraduationCap,
+  FaUsers,
+  FaChalkboardTeacher
 } from "react-icons/fa"
 
-// --- UTILITY: ANIMATED COUNTER ---
+// --- UTILITY: STATIC COUNTER ---
 function Counter({ value, suffix = "" }: { value: number; suffix?: string }) {
-  const ref = useRef<HTMLSpanElement>(null)
-  const motionValue = useMotionValue(0)
-  const springValue = useSpring(motionValue, { damping: 40, stiffness: 80 })
-  const isInView = useInView(ref, { once: true, margin: "-100px" })
-
-  useEffect(() => {
-    if (isInView) {
-      motionValue.set(value)
-    }
-  }, [isInView, value, motionValue])
-
-  useEffect(() => {
-    springValue.on("change", (latest) => {
-      if (ref.current) {
-        ref.current.textContent = Math.floor(latest).toLocaleString() + suffix
-      }
-    })
-  }, [springValue, suffix])
-
-  return <span ref={ref} className="tabular-nums" />
+  return (
+    <span className="tabular-nums">
+      {value.toLocaleString("en-US")}
+      {suffix}
+    </span>
+  )
 }
 
 // --- DATASET: METRICS ---
 const metrics = [
   {
     id: 1,
-    value: 700,
+    value: 4167,
     suffix: "+",
-    label: "Legislative Staff Trained",
-    sub: "Institutional Renewal",
-    icon: <FaGavel />,
+    label: "Legislators Reached Through Training",
+    sub: "2019–2022 · NILDS Training Dept.",
+    sourceUrl: "https://nilds.gov.ng/departments/training",
+    sourceLabel: "NILDS Training & International Cooperation Department",
+    icon: <FaChalkboardTeacher />,
     color: "text-blue-400",
     glow: "shadow-blue-500/20"
   },
   {
     id: 2,
-    value: 36,
-    suffix: " States + FCT",
-    label: "National Footprint",
-    sub: "National Coverage",
-    icon: <FaGlobeAfrica />,
+    value: 3000,
+    suffix: "+",
+    label: "Legislative Aides Trained",
+    sub: "2019–2022 · NILDS Training Dept.",
+    sourceUrl: "https://nilds.gov.ng/departments/training",
+    sourceLabel: "NILDS Training & International Cooperation Department",
+    icon: <FaUsers />,
     color: "text-emerald-400",
     glow: "shadow-emerald-500/20"
   },
   {
     id: 3,
-    value: 800,
+    value: 1000,
     suffix: "+",
-    label: "Research Publications",
-    sub: "Intellectual Capital",
-    icon: <FaBook />,
+    label: "State Legislative Training Participants",
+    sub: "2019–2022 · NILDS Training Dept.",
+    sourceUrl: "https://nilds.gov.ng/departments/training",
+    sourceLabel: "NILDS Training & International Cooperation Department",
+    icon: <FaGlobeAfrica />,
     color: "text-indigo-400",
     glow: "shadow-indigo-500/20"
   },
   {
     id: 4,
-    value: 5000,
-    suffix: "+",
-    label: "Mentees & Students",
-    sub: "Future Leaders",
-    icon: <FaAward />,
+    value: 318,
+    suffix: "",
+    label: "FULOKOJA–NILDS PhD Admissions",
+    sub: "Since Aug 2022 · NILDS Matriculation Report",
+    sourceUrl: "https://nilds.gov.ng/matriculation-vc-tasks-ph-d-students-on-societal-development-through-research",
+    sourceLabel: "Official NILDS Matriculation Report",
+    icon: <FaGraduationCap />,
     color: "text-purple-400",
     glow: "shadow-purple-500/20"
   },
@@ -175,6 +166,18 @@ export default function ImpactDashboard() {
                 <p className="text-slate-400 text-sm font-medium italic">
                   {metric.label}
                 </p>
+                {metric.sourceUrl && (
+                  <a
+                    href={metric.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="mt-4 inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-blue-400 underline decoration-dotted focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/60 rounded transition-colors"
+                    aria-label={`View source: ${metric.sourceLabel}`}
+                  >
+                    Source: {metric.sourceLabel}
+                  </a>
+                )}
               </div>
             </motion.div>
           ))}
@@ -226,7 +229,7 @@ export default function ImpactDashboard() {
   )
 }
 
-function HighlightCard({ item, isLink = false }: { item: any, isLink?: boolean }) {
+function HighlightCard({ item, isLink = false }: { item: { title: string; category: string; icon: React.ReactNode; description: string; stat: string; href?: string }, isLink?: boolean }) {
   return (
     <div className={`h-full bg-slate-900/10 backdrop-blur-md p-10 rounded-[3rem] border border-slate-900 relative overflow-hidden transition-all duration-700 ${isLink ? 'hover:border-blue-500/40 hover:bg-blue-600/[0.02]' : ''}`}>
       
@@ -244,7 +247,7 @@ function HighlightCard({ item, isLink = false }: { item: any, isLink?: boolean }
       </h3>
       
       <p className="text-slate-500 leading-relaxed mb-8 text-lg font-light italic">
-        "{item.description}"
+        &ldquo;{item.description}&rdquo;
       </p>
 
       {isLink && (

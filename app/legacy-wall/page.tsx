@@ -73,7 +73,7 @@ const milestones = [
     title: "Digital Transformation of NASS",
     category: "Infrastructure",
     icon: <FaGlobeAfrica />,
-    description: "Training 700+ staff and launching the 'Paperless Parliament' initiative to modernize operations.",
+    description: "Training 700+ staff and launching the 'Paperless Parliament' initiative to modernize operations. (Figure pending verification.)",
     year: "2025",
     href: "/blog/digital-transformation", // ✅ Pointing to Blog
     featured: true,

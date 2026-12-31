@@ -84,7 +84,7 @@ export default function InclusiveLeaderPage() {
               young Nigerians can speak directly to power. He believes youth leadership is not for "tomorrow"—it starts today.
             </p>
             <ul className="space-y-3">
-              <li className="flex items-center gap-3 text-slate-300"><FaUsers className="text-teal-500" /> Mentorship of 5,000+ Students</li>
+              <li className="flex items-center gap-3 text-slate-300"><FaUsers className="text-teal-500" /> Mentorship of 5,000+ Students (pending verification)</li>
               <li className="flex items-center gap-3 text-slate-300"><FaHandsHelping className="text-teal-500" /> Civic Responsibility Training</li>
             </ul>
           </div>

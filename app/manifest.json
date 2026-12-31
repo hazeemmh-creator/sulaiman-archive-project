@@ -1,10 +1,11 @@
 {
-  "name": "The Sulaiman Standard",
+  "name": "Prof. Abubakar O. Sulaiman Digital Legacy Archive",
   "short_name": "Sulaiman Archive",
+  "description": "Independent digital archive documenting the scholarship, leadership, and public service of Prof. Abubakar O. Sulaiman — The Sulaiman Standard.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#10243A",
+  "theme_color": "#10243A",
   "orientation": "portrait",
   "icons": [
     {
