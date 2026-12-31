@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     siteName: "Prof. Abubakar O. Sulaiman Digital Legacy Archive",
     images: [
       {
-        url: "/hero-background.jpg",
+        url: "/stand alone.jpg",
         width: 1200,
         height: 630,
         alt: "Prof. Abubakar O. Sulaiman Digital Legacy Archive",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Prof. Abubakar O. Sulaiman Digital Legacy Archive",
     description: "Documenting scholarship, governance, and public service — The Sulaiman Standard.",
-    images: ["/hero-background.jpg"],
+    images: ["/stand alone.jpg"],
   },
 }
 
